@@ -23,4 +23,4 @@
 |-------|------|------|
 | oh-story-claudecode | github.com/worldwonderer/oh-story-claudecode | ⏸️ 暂停（网络不可达） |
 
-*上次更新: 2026-06-25*
+*上次更新: 2026-06-26*
